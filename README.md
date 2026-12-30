@@ -1,10 +1,8 @@
 <img src="./tegucigalpa.svg" width="100%" alt="Luis Enrique, full-stack developer in Tegucigalpa, Honduras">
 
-## Selected work
+## [Invictus Legal](https://invictuslegalhn.com)
 
-**[Invictus Legal](https://invictuslegalhn.com)** · Client portal for legal services  
-**[La Barra](https://github.com/lbcrv/la-barra)** · Multiplayer 3D foosball in the browser  
-**[Interrogatorio](https://github.com/lbcrv/interrogatorio)** · A detective game in English and Spanish
+I build and maintain a portal where clients in Honduras can follow their legal cases, share documents and message their lawyers.
 
 ---
 
